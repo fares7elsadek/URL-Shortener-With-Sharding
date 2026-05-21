@@ -59,13 +59,13 @@ This application consists of:
 - **Query Parameter**: `url` (The original long URL)
 - **Example**:
   ```bash
-  curl -X POST "http://localhost:5000/?url=https://github.com/fares/sharding-project"
+  curl -X POST "http://localhost:5000/?url=https://github.com/fares7elsadek/URL-Shortener-With-Sharding"
   ```
 - **Response**: Returns the generated `urlId`, the original `url`, and the `server` (port) it was sharded to.
   ```json
   {
       "urlId": "a1b2c",
-      "url": "https://github.com/fares/sharding-project",
+      "url": "https://github.com/fares7elsadek/URL-Shortener-With-Sharding",
       "server": "5431"
   }
   ```
